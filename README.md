@@ -145,7 +145,3 @@ Test 6 wurde mit einem temporären Schritt simuliert, der absichtlich einen Fehl
 ## Technologien
 
 Microsoft Forms · Power Automate (Cloud Flow, Bereiche/Try-Catch, Ausdrücke) · AI Builder (Prompt mit JSON-Ausgabe) · SharePoint / Microsoft Lists · Approvals · Power Apps (Canvas App, Power Fx)
-
----
-
-**Autorin:** Adrienn Nemes
